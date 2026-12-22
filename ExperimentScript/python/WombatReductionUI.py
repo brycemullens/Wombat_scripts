@@ -103,6 +103,12 @@ regain_sum.title = 'Sum before refinement'
 Group('Recalculate Gain').add(regain_apply,regain_iterno,regain_store,regain_store_filename,
                               regain_load,regain_load_filename,regain_sum)
 
+# FFT Filter
+fft_apply = Par('bool', False)
+fft_apply.title = 'Apply?'
+
+Group('FFT Filter (Dev.)').add(fft_apply)
+
 # Plot Helper
 plh_from = Par('string', 'Plot 2', options = ['Plot 1', 'Plot 2', 'Plot 3'])
 plh_from.title = 'From'
